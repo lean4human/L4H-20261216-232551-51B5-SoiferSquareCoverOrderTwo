@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232551-51B5-SoiferSquareCoverOrderTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "0f805e7e214a57762660aa82497540a974de55b04dd8c5681fa761afb41d539e",
+      "source": {
+        "revision": "9843fb166e7b0fa40ccc31be0c7aa94f61d8332c",
+        "path": "README.md",
+        "sha256": "66391542913d80bbddcd42e52f5596a2a53a13673766d8c3fec17080a01e7123",
+        "authors": [
+          "Alexander Soifer"
+        ],
+        "locator": "Open Problem Garden, node 37327, Discussion, second order",
+        "prior_credit": "Alexander Soifer lists this interval on page 383 without a proof there. Xu and Zhao later report the exact value seven."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\Pi(n)$ be the minimum number of unit squares covering a square of some side $L>n$. Then $5 \\leq \\Pi (2) \\leq 7$.",
+          "title": "Soifer’s covering bounds at order 2",
+          "value": "At order 2, fewer than 5 tiles cannot suffice and 7 suffice."
+        },
+        "zh": {
+          "statement": "记 $\\Pi(n)$ 为覆盖某个边长 $L>n$ 的正方形所需的最少单位正方形数。则 $5 \\leq \\Pi (2) \\leq 7$。",
+          "title": "Soifer 的二阶正方形覆盖界",
+          "value": "在第 2 阶，少于 5 块无法覆盖，7 块可以覆盖。"
+        }
+      }
+    }
+  }
 }
