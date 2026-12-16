@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0f805e7e214a57762660aa82497540a974de55b04dd8c5681fa761afb41d539e",
-      "source": {
-        "revision": "9843fb166e7b0fa40ccc31be0c7aa94f61d8332c",
-        "path": "README.md",
-        "sha256": "66391542913d80bbddcd42e52f5596a2a53a13673766d8c3fec17080a01e7123",
-        "authors": [
-          "Alexander Soifer"
-        ],
-        "locator": "Open Problem Garden, node 37327, Discussion, second order",
-        "prior_credit": "Alexander Soifer lists this interval on page 383 without a proof there. Xu and Zhao later report the exact value seven."
-      },
       "reading": {
         "en": {
           "statement": "Let $\\Pi(n)$ be the minimum number of unit squares covering a square of some side $L>n$. Then $5 \\leq \\Pi (2) \\leq 7$.",
@@ -35,7 +23,43 @@
           "title": "Soifer 的二阶正方形覆盖界",
           "value": "在第 2 阶，少于 5 块无法覆盖，7 块可以覆盖。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Side length strictly exceeds the integer. All four sides of each square are included.",
+        "correspondence": {
+          "conclusion": "All feasible counts are at least 5, and the count 7 is attainable.",
+          "correspondence": "A cover extends to a larger count by repeating tiles. This makes feasibility at the upper endpoint equivalent to the upper bound on the minimum.",
+          "definitions": "Translate and rotate the target to the box from zero to L in each coordinate. The two projection directions are orthogonal unit vectors. Each absolute projection from the center must be at most one half.",
+          "hypotheses": "Use closed unit squares with independent rotations and translations. Overlaps and protrusions are allowed. The entire closed target must be covered.",
+          "reviewer": "site-review-0KZMOV1qDLZ15hZLUIFSyIqGOfi-NfZZPGFnywg5qQM",
+          "scope": "The stated result for order 2 alone.",
+          "source_statement": "Let $\\Pi(n)$ be the minimum number of unit squares covering a square of some side $L>n$. Then $5 \\leq \\Pi (2) \\leq 7$."
+        },
+        "dependencies": "Real arithmetic, natural order, absolute value and finite indices.",
+        "domains": "Finite indexed families of closed squares in the real Euclidean plane.",
+        "evidence": {
+          "audit_sha256": "0808d3577f7dc0d142963b524509ed5df58a017d87b433d2cc06090ed12bab72",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a78ba3e4b88ab804edf93169b435bae58357577958fd05d6269bc7035e8645a5"
+        },
+        "nonvacuity": "A grid with n plus one rows and n plus one columns covers a strictly larger square.",
+        "preparer": "site-publication-9843fb166e7b0fa40ccc31be0c7aa94f61d8332c",
+        "reviewer": "site-review-0KZMOV1qDLZ15hZLUIFSyIqGOfi-NfZZPGFnywg5qQM",
+        "source_sha256": "66391542913d80bbddcd42e52f5596a2a53a13673766d8c3fec17080a01e7123",
+        "target_digest": "0f805e7e214a57762660aa82497540a974de55b04dd8c5681fa761afb41d539e"
+      },
+      "source": {
+        "authors": [
+          "Alexander Soifer"
+        ],
+        "locator": "Open Problem Garden, node 37327, Discussion, second order",
+        "path": "README.md",
+        "prior_credit": "Alexander Soifer lists this interval on page 383 without a proof there. Xu and Zhao later report the exact value seven.",
+        "revision": "9843fb166e7b0fa40ccc31be0c7aa94f61d8332c",
+        "sha256": "66391542913d80bbddcd42e52f5596a2a53a13673766d8c3fec17080a01e7123"
+      },
+      "state": "ready",
+      "target_digest": "0f805e7e214a57762660aa82497540a974de55b04dd8c5681fa761afb41d539e"
     }
   }
 }

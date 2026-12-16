@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Four tiles have total area four which is strictly too small.",
+      "clause": "lower",
+      "conclusion": "Every feasible tile count must meet the stated lower endpoint.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Every feasible tile count must meet the stated lower endpoint.",
+      "dependencies": "Xu and Zhao Theorem 1 gives the stronger exact minimum seven. This implies both printed endpoints.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "The seven tile construction reported in arXiv 2612.22711v1 realizes a side above two.",
+      "quantifiers": "The lower bound tests every feasible count at order two, and seven tiles must attain some larger side.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. Every feasible tile count must meet the stated lower endpoint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four tiles have total area four which is strictly too small.",
+      "clause": "upper",
+      "conclusion": "The existence assertion supplies a cover at the claimed upper count.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The existence assertion supplies a cover at the claimed upper count.",
+      "dependencies": "Xu and Zhao Theorem 1 gives the stronger exact minimum seven. This implies both printed endpoints.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "The seven tile construction reported in arXiv 2612.22711v1 realizes a side above two.",
+      "quantifiers": "The lower bound tests every feasible count at order two, and seven tiles must attain some larger side.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The existence assertion supplies a cover at the claimed upper count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four tiles have total area four which is strictly too small.",
+      "clause": "side",
+      "conclusion": "The selected real side length strictly exceeds the integer order.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The selected real side length strictly exceeds the integer order.",
+      "dependencies": "Xu and Zhao Theorem 1 gives the stronger exact minimum seven. This implies both printed endpoints.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "The seven tile construction reported in arXiv 2612.22711v1 realizes a side above two.",
+      "quantifiers": "The lower bound tests every feasible count at order two, and seven tiles must attain some larger side.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The selected real side length strictly exceeds the integer order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Four tiles have total area four which is strictly too small.",
+      "clause": "tiles",
+      "conclusion": "Each pair of direction coordinates has squared norm one.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Each pair of direction coordinates has squared norm one.",
+      "dependencies": "Xu and Zhao Theorem 1 gives the stronger exact minimum seven. This implies both printed endpoints.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "The seven tile construction reported in arXiv 2612.22711v1 realizes a side above two.",
+      "quantifiers": "The lower bound tests every feasible count at order two, and seven tiles must attain some larger side.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. Each pair of direction coordinates has squared norm one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a78ba3e4b88ab804edf93169b435bae58357577958fd05d6269bc7035e8645a5",
+  "repository": "lean4human/L4H-20261216-232551-51B5-SoiferSquareCoverOrderTwo",
+  "reviewer_operation": "site-review-0KZMOV1qDLZ15hZLUIFSyIqGOfi-NfZZPGFnywg5qQM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The lower bound tests every feasible count at order two, and seven tiles must attain some larger side. Xu and Zhao Theorem 1 gives the stronger exact minimum seven. This implies both printed endpoints. Four tiles have total area four which is strictly too small.",
+  "source_digest": "66391542913d80bbddcd42e52f5596a2a53a13673766d8c3fec17080a01e7123",
+  "target_id": "proposition"
+}
